@@ -579,6 +579,8 @@ obj.entries.client_cache_ttl_sec = "0";
                     { overlay_id: "caption:status", source: "local", caption: { type: "status" } },
                     { overlay_id: "caption:poll", source: "local", caption: { type: "poll" } },
                     { overlay_id: "caption:link", source: "local", caption: { type: "link" } },
+                    { overlay_id: "caption:alt_text", source: "local", caption: { type: "alt_text" } },
+                    { overlay_id: "caption:camera_filter", source: "local", caption: { type: "camera_filter" } },
                     { overlay_id: "caption:campaign_phrase_bank", source: "local", caption: { type: "campaign_phrase_bank" } } // custom
                 ]
             }
