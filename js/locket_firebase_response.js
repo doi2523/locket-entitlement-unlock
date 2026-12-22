@@ -14,7 +14,7 @@ try {
 
 obj.appName = "com.locket.Locket";
 obj.state = "UPDATE";
-obj.templateVersion = String(Date.now());
+obj.templateVersion = "7271";
 obj.entries = obj.entries || {};
 
 // ============================================================
