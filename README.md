@@ -17,7 +17,7 @@ Tập trung 1 module VIP duy nhất, đầy đủ các tính năng thực tế �
 Dán trực tiếp URL module sau vào mục **Mô-đun (Modules)** trong Shadowrocket:
 
 ```text
-https://raw.githubusercontent.com/Xwuan19/locket-gold-hub/main/shadowrocket/modules/Locket_VIP.module
+https://raw.githubusercontent.com/doi2523/locket-entitlement-unlock/main/modules/Locket_VIP.module
 ```
 
 > [!IMPORTANT]
@@ -29,7 +29,7 @@ https://raw.githubusercontent.com/Xwuan19/locket-gold-hub/main/shadowrocket/modu
 
 ## Ứng Dụng Khác (Surge / Loon / Quantumult X / Stash)
 
-- **Surge**: `https://raw.githubusercontent.com/Xwuan19/locket-gold-hub/main/shadowrocket/modules/Locket_RemoteConfig.sgmodule`
-- **Loon**: `https://raw.githubusercontent.com/Xwuan19/locket-gold-hub/main/shadowrocket/modules/Locket_RemoteConfig.plugin`
-- **Quantumult X**: `https://raw.githubusercontent.com/Xwuan19/locket-gold-hub/main/shadowrocket/modules/Locket_RemoteConfig.snippet`
-- **Stash**: `https://raw.githubusercontent.com/Xwuan19/locket-gold-hub/main/shadowrocket/modules/Locket_RemoteConfig.stoverride`
+- **Surge**: `https://raw.githubusercontent.com/doi2523/locket-entitlement-unlock/main/modules/Locket_RemoteConfig.sgmodule`
+- **Loon**: `https://raw.githubusercontent.com/doi2523/locket-entitlement-unlock/main/modules/Locket_RemoteConfig.plugin`
+- **Quantumult X**: `https://raw.githubusercontent.com/doi2523/locket-entitlement-unlock/main/modules/Locket_RemoteConfig.snippet`
+- **Stash**: `https://raw.githubusercontent.com/doi2523/locket-entitlement-unlock/main/modules/Locket_RemoteConfig.stoverride`
