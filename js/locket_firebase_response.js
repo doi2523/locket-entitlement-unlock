@@ -14,7 +14,7 @@ try {
 
 obj.appName = "com.locket.Locket";
 obj.state = "UPDATE";
-obj.templateVersion = "7271";
+obj.templateVersion = String(Date.now());
 obj.entries = obj.entries || {};
 
 // ============================================================
@@ -60,7 +60,7 @@ var baseEntries = {
     android_user_data_export_enabled: "false",
     android_widget_frame_event_enabled: "true",
     app_check_enabled: "true",
-    beta_features_enabled: "false",
+    beta_features_enabled: "true",
     birthday_feature_config: JSON.stringify({ profile_menu: true, prompt_interval: 1209600, show_frame: true }),
     calendar_delete_moment_enabled: "true",
     calendar_rewind_enabled: "false",
@@ -68,9 +68,9 @@ var baseEntries = {
     camera_styles_premium: "[]",
     captions_enabled: "true",
     capture_classification_config: JSON.stringify({ detection: true, debug_caption: false, expanded_sheet_legacy_support: true, display_reaction_suggestions: true }),
-    cdn_domain_replacements: JSON.stringify({ "firebasestorage.googleapis.com": "cdn.locketcamera.com" }),
+    cdn_domain_replacements: JSON.stringify({}),
     cdn_domain_replacements_video: "true",
-    celebrity_inbox_limit: "5",
+    celebrity_inbox_limit: "999999",
     chat_mode: "5",
     chat_reactions_enabled: "true",
     chat_read_receipts: "true",
@@ -114,7 +114,7 @@ var baseEntries = {
     include_social_metadata_in_invite_link: "true",
     link_caption_link_enabled: "true",
     lunar_new_year_app_icon_enabled: "true",
-    max_friends_count: "20",
+    max_friends_count: "999999",
     messages_integration: "true",
     moment_reactions_v2: "true",
     moment_views_enabled: "true",
@@ -128,7 +128,7 @@ var baseEntries = {
     notification_preferences_live_activities: "true",
     notification_reply_body_visible: "true",
     overlays_config: JSON.stringify({ legacy_captions_enabled: true, send_enabled: true, view_enabled: true }),
-    overlays_v2_config: JSON.stringify({ suggestions_enabled: false, logging_enabled: false }),
+    overlays_v2_config: JSON.stringify({ suggestions_enabled: true, logging_enabled: false }),
     parent_center: "true",
     profile_badge_visible: "true",
     profile_friends_button: JSON.stringify({ enabled: true }),
@@ -148,7 +148,7 @@ var baseEntries = {
     server_friend_suggestions: "true",
     set_client_data_enabled: "true",
     set_notification_token_function: "true",
-    share_history_config: JSON.stringify({ prompt_enabled: true, fetching_enabled: true }),
+    share_history_config: JSON.stringify({ prompt_enabled: false, fetching_enabled: true }),
     show_all_contacts: "true",
     show_friend_limit_on_cam: "false",
     show_friend_suggestions_by_default: "true",
@@ -167,10 +167,10 @@ var baseEntries = {
     timestamp_based_history_fetches: "true",
     typing_indicators_enabled: "true",
     unsend_message_enabled: "true",
-    upload_main: "false",
-    upload_main_image_quality: "0.6",
+    upload_main: "true",
+    upload_main_image_quality: "1.0",
     upload_main_image_size: "1440",
-    upload_thumbnail_image_quality: "0.8",
+    upload_thumbnail_image_quality: "1.0",
     upload_thumbnail_image_size: "1020",
     upload_use_heif_main: "false",
     upload_use_heif_thumbnail: "false",
@@ -252,7 +252,7 @@ Object.assign(obj.entries, {
         custom_widget_frames: true
     }),
     paywall_presentation_config: JSON.stringify({
-        uid: "v1_no_popup",
+        uid: "paywall_testflight",
         onboarding: false,
         after_sent_moment: false,
         on_foreground: false,
@@ -659,6 +659,12 @@ Object.assign(obj.entries, {
 var responseHeaders = (typeof $response !== "undefined" && $response && $response.headers)
     ? Object.assign({}, $response.headers)
     : {};
+for (var hKey of Object.keys(responseHeaders)) {
+    var lower = hKey.toLowerCase();
+    if (lower === "cache-control" || lower === "pragma" || lower === "expires") {
+        delete responseHeaders[hKey];
+    }
+}
 responseHeaders["Cache-Control"] = "no-store, no-cache, must-revalidate, max-age=0";
 responseHeaders["Pragma"] = "no-cache";
 responseHeaders["Expires"] = "0";
