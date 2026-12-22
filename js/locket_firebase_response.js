@@ -376,7 +376,8 @@ Object.assign(obj.entries, {
                 { overlay_id: "caption:fitness", source: "local", caption: { type: "fitness" } },
                 { overlay_id: "caption:status", source: "local", caption: { type: "status" } },
                 { overlay_id: "caption:poll", source: "local", caption: { type: "poll" } },
-                { overlay_id: "caption:link", source: "local", caption: { type: "link" } }
+                { overlay_id: "caption:link", source: "local", caption: { type: "link" } },
+                { overlay_id: "caption:campaign_phrase_bank", source: "local", caption: { type: "campaign_phrase_bank" } } // custom
             ]
         }
     ])
@@ -387,6 +388,11 @@ Object.assign(obj.entries, {
 // 2.5. CUSTOM ENTRIES (bổ sung từ locket_firebase_response_v2.js)
 // ============================================================
 Object.assign(obj.entries, {
+    "workout_caption_enabled": "true", // custom
+    "steps_caption_enabled": "true", // custom
+    "caption_interaction_tips_enabled": "true", // custom
+    "overlay_carousel_scroll_loop_enabled": "true", // custom
+    "review_caption_location_enabled": "true", // custom
     "camera_filter_enabled": "true", // custom
     "camera_filters_enabled": "true", // custom
     "filters_enabled": "true", // custom
